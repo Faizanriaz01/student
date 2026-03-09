@@ -48,10 +48,6 @@ show_square(2)
 
 
 
-
-
-
-
 def square_(num):
     return num * num
 
